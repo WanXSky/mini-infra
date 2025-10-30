@@ -1,0 +1,10 @@
+# Ignore semua node_modules di mana pun letaknya
+**/node_modules/
+
+# Ignore file log, build, dan dependencies lain yang nggak perlu di-push
+**/dist/
+**/build/
+**/.env
+**/.DS_Store
+**/npm-debug.log*
+**/yarn-error.log*
